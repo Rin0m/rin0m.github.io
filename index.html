@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Monir Ghorbani — Softwareentwicklung &amp; Portfolio</title>
+  <meta name="description" content="Persönliches Portfolio von Monir Ghorbani — Student an der Westfälischen Hochschule Gelsenkirchen mit Fokus auf Java, Spring Boot und Webentwicklung.">
+  <meta property="og:title" content="Monir Ghorbani — Portfolio">
+  <meta property="og:description" content="Projekte in Java (Spring Boot), JavaScript, Node.js und HTML/CSS — Lebenslauf, Ausbildung und Kontakt.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,sans-serif' font-size='26' font-weight='700'%3EMG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden" data-i18n="skipToContent">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Monir Ghorbani — Startseite">
+        <span class="brand-mark" aria-hidden="true">MG</span>
+        <span class="brand-name">Monir Ghorbani</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Hauptnavigation" data-i18n-aria="navLabel">
+        <ul>
+          <li><a href="#projects" data-i18n="navProjects">Projekte</a></li>
+          <li><a href="#experience" data-i18n="navExperience">Erfahrung</a></li>
+          <li><a href="#education" data-i18n="navEducation">Ausbildung</a></li>
+          <li><a href="#skills" data-i18n="navSkills">Kenntnisse</a></li>
+          <li><a href="#contact" data-i18n="navContact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Sprache wählen" data-i18n-aria="langGroupLabel">
+          <button type="button" class="lang-btn" data-lang="de" aria-pressed="true">DE</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="icon-btn theme-toggle">
+          <span class="theme-option theme-option--to-dark">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+            </svg>
+            <span class="visually-hidden" data-i18n="switchToDark">Zum Dunkelmodus wechseln</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <span class="visually-hidden" data-i18n="switchToLight">Zum Hellmodus wechseln</span>
+          </span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span class="visually-hidden" data-i18n="toggleMenu">Menü öffnen</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation" data-i18n-aria="mobileNavLabel" hidden>
+      <ul class="container">
+        <li><a href="#projects" data-i18n="navProjects">Projekte</a></li>
+        <li><a href="#experience" data-i18n="navExperience">Erfahrung</a></li>
+        <li><a href="#education" data-i18n="navEducation">Ausbildung</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Kenntnisse</a></li>
+        <li><a href="#contact" data-i18n="navContact">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Westfälische Hochschule Gelsenkirchen · seit 10/2025</span>
+          </p>
+
+          <h1 id="main-content" tabindex="-1">Monir Ghorbani</h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Student &amp; Entwickler mit Fokus auf Java, Spring Boot und moderne Webanwendungen.
+          </p>
+
+          <p class="hero-bio" data-i18n="heroBio">
+            Ich entwickle gerne mit Java, JavaScript und HTML/CSS — von sauberen REST-APIs bis hin zu mehrsprachigen Echtzeit-Webapps. Neben der technischen Umsetzung beobachte ich aufmerksam, was im Alltag oder am Markt fehlt, und verwandle eigene Ideen in funktionierende Software.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">Projekte ansehen</a>
+            <a href="mailto:mo.ghorbani@gmx.de" class="btn btn-secondary" data-i18n="ctaEmail">E-Mail schreiben</a>
+            <a href="https://github.com/Rin0m" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="#" class="btn btn-ghost linkedin-link" target="_blank" rel="noopener noreferrer" hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Kurzprofil" data-i18n-aria="profileCardLabel">
+          <div class="profile-card-head">
+            <div class="avatar-monogram" aria-hidden="true">MG</div>
+            <div>
+              <p class="profile-card-name">Monir Ghorbani</p>
+              <p class="profile-card-handle">@Rin0m</p>
+            </div>
+          </div>
+
+          <dl class="quick-facts">
+            <div class="fact-row">
+              <dt data-i18n="factStudyLabel">Studium</dt>
+              <dd data-i18n="factStudyValue">Westfälische Hochschule Gelsenkirchen</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="factFocusLabel">Fokus</dt>
+              <dd>Java · Spring Boot · JS · Node.js</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="factLanguagesLabel">Sprachen</dt>
+              <dd data-i18n="factLanguagesValue">Deutsch · Englisch · Persisch / Dari</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="factContactLabel">E-Mail</dt>
+              <dd><a href="mailto:mo.ghorbani@gmx.de">mo.ghorbani@gmx.de</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="projectsEyebrow">Ausgewählte Arbeiten</p>
+        <h2 data-i18n="projectsTitle">GitHub-Projekte</h2>
+        <p class="section-lead" data-i18n="projectsLead">
+          Eigene Open-Source-Projekte aus den Bereichen Backend-Entwicklung, REST-APIs und Echtzeit-Webanwendungen.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-type" data-i18n="p1Type">Backend · REST API</span>
+            <span class="project-lang">Java 21</span>
+          </div>
+          <h3>LinkForge</h3>
+          <p class="project-desc" data-i18n="p1Desc">
+            Produktionsnaher URL-Shortener als REST-API mit Spring Boot: erzeugt eindeutige 6-stellige Base62-Kurzlinks mit HTTP-302-Weiterleitung, Klick-Statistiken, Eingabevalidierung und zentraler JSON-Fehlerbehandlung.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li data-i18n="p1H1">OpenAPI / Swagger-UI &amp; JUnit-/MockMvc-Integrationstests</li>
+            <li data-i18n="p1H2">Multi-Stage-Dockerfile &amp; automatisierte GitHub-Actions-CI</li>
+          </ul>
+          <ul class="tag-list" role="list" aria-label="Technologien für LinkForge">
+            <li>Java 21</li>
+            <li>Spring Boot 4</li>
+            <li>Spring Data JPA</li>
+            <li>Swagger UI</li>
+            <li>Docker</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Rin0m/LinkForge" class="link-arrow" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="viewCodeLinkForge">Repository LinkForge auf GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-type" data-i18n="p2Type">Echtzeit-Webapp · Telegram Mini App</span>
+            <span class="project-lang">JavaScript</span>
+          </div>
+          <h3>Shahrbazi <span class="project-sub" lang="fa">(شهربازی)</span></h3>
+          <p class="project-desc" data-i18n="p2Desc">
+            Echtzeit-Multiplayer-Spieleplattform für Browser und Telegram mit 14 klassischen Brett-, Karten-, Logik- und Partyspielen (u. a. Schach, Backgammon, Ludo, Hokm, Codenames, Mafia und Sudoku).
+          </p>
+          <ul class="project-highlights" role="list">
+            <li data-i18n="p2H1">Live-Lobbys, KI-Bots, monatliche Bestenlisten &amp; modulare Plugin-Engine</li>
+            <li data-i18n="p2H2">Dreisprachige Oberfläche: Persisch (RTL), Deutsch &amp; Englisch</li>
+          </ul>
+          <ul class="tag-list" role="list" aria-label="Technologien für Shahrbazi">
+            <li>Node.js</li>
+            <li>Express 4</li>
+            <li>Socket.IO 4</li>
+            <li>grammY</li>
+            <li>HTML5 / CSS3</li>
+            <li>i18n</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Rin0m/Sharebazi" class="link-arrow" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="viewCodeShahrbazi">Repository Shahrbazi auf GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-type" data-i18n="p3Type">Multiplayer-Browserspiel</span>
+            <span class="project-lang">HTML / JS</span>
+          </div>
+          <h3>Esm Famil</h3>
+          <p class="project-desc" data-i18n="p3Desc">
+            Kostenloses „Stadt, Land, Fluss“-Echtzeitspiel für 2–12 Personen ohne Anmeldung – mit frei anpassbaren Kategorien, Timern, Gastgeber-Auswertung und acht wählbaren persischen Teppich-Themes.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li data-i18n="p3H1">Automatisierter Mehrspieler-Simulationstest (3 Clients)</li>
+            <li data-i18n="p3H2">Vollständig lokalisiert auf Persisch, Deutsch &amp; Englisch</li>
+          </ul>
+          <ul class="tag-list" role="list" aria-label="Technologien für Esm Famil">
+            <li>Node.js</li>
+            <li>Vanilla JS</li>
+            <li>HTML5 / CSS3</li>
+            <li>Multiplayer</li>
+            <li>i18n</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Rin0m/esm-famil" class="link-arrow" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="viewCodeEsmFamil">Repository Esm Famil auf GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <p class="more-projects">
+        <a href="https://github.com/Rin0m?tab=repositories" class="link-arrow" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="allRepos">Alle Repositories auf GitHub (@Rin0m) ansehen</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </p>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section container">
+      <div class="two-col">
+        <div id="experience" class="col-block">
+          <div class="section-head compact">
+            <p class="eyebrow" data-i18n="expEyebrow">Werdegang</p>
+            <h2 data-i18n="expTitle">Praktische Erfahrung</h2>
+          </div>
+
+          <ol class="timeline" role="list">
+            <li class="timeline-item reveal">
+              <span class="timeline-date">08/2021 – 07/2022</span>
+              <h3>REWE Conrad</h3>
+              <p class="timeline-role" data-i18n="exp1Role">Gelenktes Praktikum zum Erwerb der Fachhochschulreife</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">07/2018 – 08/2018</span>
+              <h3>Eckhard Frodermann Dipl.-Ing. Architekt BDA</h3>
+              <p class="timeline-role" data-i18n="exp2Role">Praktikum im Architekturbüro</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">09/2017 – 12/2017</span>
+              <h3>Netzwerk Ehrenamt Dorsten</h3>
+              <p class="timeline-role" data-i18n="exp3Role">Praktische Erfahrung &amp; ehrenamtliche Mitarbeit</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">01/2013 – 12/2015</span>
+              <h3>Autotuning Fardis, Iran</h3>
+              <p class="timeline-role" data-i18n="exp4Role">Vollzeitbeschäftigung</p>
+            </li>
+          </ol>
+        </div>
+
+        <div id="education" class="col-block">
+          <div class="section-head compact">
+            <p class="eyebrow" data-i18n="eduEyebrow">Bildungsweg</p>
+            <h2 data-i18n="eduTitle">Studium &amp; Ausbildung</h2>
+          </div>
+
+          <ol class="timeline" role="list">
+            <li class="timeline-item timeline-item--current reveal">
+              <span class="timeline-date" data-i18n="edu1Date">Seit 10/2025</span>
+              <h3>Westfälische Hochschule Gelsenkirchen</h3>
+              <p class="timeline-role" data-i18n="edu1Role">Studium</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">08/2017 – 07/2021</span>
+              <h3>Paul Spiegel Berufskolleg, Dorsten</h3>
+              <p class="timeline-role" data-i18n="edu2Role">Fachhochschulreife</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">08/2016 – 07/2017</span>
+              <h3>Paul Spiegel Berufskolleg, Dorsten</h3>
+              <p class="timeline-role" data-i18n="edu3Role">Ausbildungsvorbereitung (Internationale Förderklasse)</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">08/2009 – 07/2010</span>
+              <h3 data-i18n="edu4School">Weiterführende Schule Rachnamai, Iran</h3>
+              <p class="timeline-role" data-i18n="edu4Role">Schulische Ausbildung</p>
+            </li>
+            <li class="timeline-item reveal">
+              <span class="timeline-date">08/2004 – 07/2009</span>
+              <h3 data-i18n="edu5School">Grundschule Sarasiab, Iran</h3>
+              <p class="timeline-role" data-i18n="edu5Role">Grundschulbildung</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Languages -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="skillsEyebrow">Kompetenzen</p>
+        <h2 data-i18n="skillsTitle">Kenntnisse &amp; Sprachen</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3 data-i18n="skillCat1">Programmiersprachen &amp; Web</h3>
+          <ul class="tag-list" role="list">
+            <li>Java (Java 21)</li>
+            <li>JavaScript</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3 data-i18n="skillCat2">Backend, Tools &amp; Software</h3>
+          <ul class="tag-list" role="list">
+            <li>Spring Boot</li>
+            <li>Node.js &amp; Express</li>
+            <li>Socket.IO</li>
+            <li>REST APIs &amp; Swagger</li>
+            <li>Git &amp; GitHub Actions</li>
+            <li>Docker &amp; Maven</li>
+            <li>JUnit &amp; MockMvc</li>
+            <li>IntelliJ IDEA</li>
+            <li>Microsoft Office</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3 data-i18n="skillCat3">Sprachen</h3>
+          <dl class="lang-list">
+            <div>
+              <dt data-i18n="langPersian">Persisch / Dari</dt>
+              <dd data-i18n="lvlNative">Muttersprache</dd>
+            </div>
+            <div>
+              <dt data-i18n="langGerman">Deutsch</dt>
+              <dd data-i18n="lvlGood">Gut</dd>
+            </div>
+            <div>
+              <dt data-i18n="langEnglish">Englisch</dt>
+              <dd data-i18n="lvlGood">Gut</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3 data-i18n="skillCat4">Interessen</h3>
+          <ul class="tag-list" role="list">
+            <li data-i18n="hobbyMusic">Musik</li>
+            <li data-i18n="hobbyCooking">Kochen</li>
+            <li data-i18n="hobbyRunning">Joggen</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <p class="eyebrow" data-i18n="contactEyebrow">Austausch &amp; Zusammenarbeit</p>
+          <h2 data-i18n="contactTitle">Kontakt</h2>
+          <p class="contact-lead" data-i18n="contactLead">
+            Du möchtest dich über ein Projekt austauschen, zusammenarbeiten oder hast eine Frage? Schreib mir gerne per E-Mail oder schau auf GitHub vorbei.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:mo.ghorbani@gmx.de" class="btn btn-primary">mo.ghorbani@gmx.de</a>
+          <button type="button" id="copy-email" class="btn btn-secondary" data-email="mo.ghorbani@gmx.de" data-i18n="copyEmail">E-Mail kopieren</button>
+          <a href="https://github.com/Rin0m" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub (@Rin0m)</a>
+          <a href="#" class="btn btn-ghost linkedin-link" target="_blank" rel="noopener noreferrer" hidden>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Monir Ghorbani</p>
+      <div class="footer-links">
+        <a href="mailto:mo.ghorbani@gmx.de">E-Mail</a>
+        <a href="https://github.com/Rin0m" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Rin0m/Profile" target="_blank" rel="noopener noreferrer" data-i18n="githubProfile">GitHub-Profil</a>
+        <a href="#" class="linkedin-link" target="_blank" rel="noopener noreferrer" hidden>LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="live-status" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
