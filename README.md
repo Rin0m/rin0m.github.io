@@ -1,4 +1,4 @@
-# Monir Ghorbani — Portfolio (`rin0m.github.io`)
+#  Portfolio
 
 Persönliche Portfolio-Website aus statischem HTML, CSS und Vanilla JavaScript (ohne Frameworks oder Build-Tools), vorbereitet für **GitHub Pages**.
 
