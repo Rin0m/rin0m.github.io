@@ -29,9 +29,8 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Monir Ghorbani — Startseite">
+      <a href="#top" class="brand" aria-label="Startseite" data-i18n-aria="homeLinkLabel">
         <span class="brand-mark" aria-hidden="true">MG</span>
-        <span class="brand-name">Monir Ghorbani</span>
       </a>
 
       <nav class="primary-nav" aria-label="Hauptnavigation" data-i18n-aria="navLabel">
@@ -91,11 +90,6 @@
     <section class="hero container">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-i18n="heroBadge">Westfälische Hochschule Gelsenkirchen · seit 10/2025</span>
-          </p>
-
           <h1 id="main-content" tabindex="-1">Monir Ghorbani</h1>
 
           <p class="hero-subtitle" data-i18n="heroSubtitle">
@@ -105,32 +99,12 @@
           <p class="hero-bio" data-i18n="heroBio">
             Ich entwickle gerne mit Java, JavaScript und HTML/CSS — von sauberen REST-APIs bis hin zu mehrsprachigen Echtzeit-Webapps. Neben der technischen Umsetzung beobachte ich aufmerksam, was im Alltag oder am Markt fehlt, und verwandle eigene Ideen in funktionierende Software.
           </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">Projekte ansehen</a>
-            <a href="mailto:mo.ghorbani@gmx.de" class="btn btn-secondary" data-i18n="ctaEmail">E-Mail schreiben</a>
-            <a href="https://github.com/Rin0m" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
-            <a href="#" class="btn btn-ghost linkedin-link" target="_blank" rel="noopener noreferrer" hidden>
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-          </div>
         </div>
 
         <aside class="profile-card" aria-label="Kurzprofil" data-i18n-aria="profileCardLabel">
           <div class="profile-card-head">
-            <div class="avatar-monogram" aria-hidden="true">MG</div>
-            <div>
-              <p class="profile-card-name">Monir Ghorbani</p>
-              <p class="profile-card-handle">@Rin0m</p>
-            </div>
+            <span class="profile-card-title" data-i18n="profileCardLabel">Kurzprofil</span>
+            <span class="profile-card-handle">@Rin0m</span>
           </div>
 
           <dl class="quick-facts">
@@ -146,168 +120,160 @@
               <dt data-i18n="factLanguagesLabel">Sprachen</dt>
               <dd data-i18n="factLanguagesValue">Deutsch · Englisch · Persisch / Dari</dd>
             </div>
-            <div class="fact-row">
-              <dt data-i18n="factContactLabel">E-Mail</dt>
-              <dd><a href="mailto:mo.ghorbani@gmx.de">mo.ghorbani@gmx.de</a></dd>
-            </div>
           </dl>
         </aside>
       </div>
     </section>
 
-    <!-- Projects -->
+    <!-- Projects Carousel -->
     <section id="projects" class="section container">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="projectsEyebrow">Ausgewählte Arbeiten</p>
-        <h2 data-i18n="projectsTitle">GitHub-Projekte</h2>
-        <p class="section-lead" data-i18n="projectsLead">
-          Eigene Open-Source-Projekte aus den Bereichen Java-Bibliotheken, REST-APIs, CLI-Tools und Echtzeit-Webanwendungen.
-        </p>
+      <div class="section-head projects-head">
+        <div>
+          <p class="eyebrow" data-i18n="projectsEyebrow">Ausgewählte Arbeiten</p>
+          <h2 id="projects-heading" data-i18n="projectsTitle">GitHub-Projekte</h2>
+          <p class="section-lead" data-i18n="projectsLead">
+            Nach links oder rechts wischen, um durch meine Java- und Web-Projekte zu blättern.
+          </p>
+        </div>
+
+        <div class="carousel-controls">
+          <button type="button" class="icon-btn carousel-btn" data-direction="previous" aria-label="Vorheriges Projekt" data-i18n-aria="carouselPrev">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn carousel-btn" data-direction="next" aria-label="Nächstes Projekt" data-i18n-aria="carouselNext">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
       </div>
 
-      <div class="projects-grid">
-        <article class="project-card project-card--featured reveal">
-          <div class="project-top">
-            <span class="project-type" data-i18n="pSwiftType">Java Library · Concurrency</span>
-            <span class="project-lang">Java 21</span>
-          </div>
-          <h3>SwiftCache</h3>
-          <p class="project-desc" data-i18n="pSwiftDesc">
-            Leichtgewichtige, threadsichere In-Memory-LRU- &amp; TTL-Cache-Bibliothek für Java 21 ohne externe Laufzeitabhängigkeiten – mit O(1)-LRU-Verdrängung, pro-Eintrag-TTL, Cache-Aside-Helper (getOrCompute) und Live-Metriken.
-          </p>
-          <ul class="project-highlights" role="list">
-            <li data-i18n="pSwiftH1">Thread-sicher via ReentrantLock &amp; CacheStats-Record (Hit-Rate, Evictions)</li>
-            <li data-i18n="pSwiftH2">Deterministische TTL-Tests per injizierbarer java.time.Clock &amp; GitHub-Actions-CI</li>
-          </ul>
-          <ul class="tag-list" role="list" aria-label="Technologien für SwiftCache">
-            <li>Java 21</li>
-            <li>Zero Dependencies</li>
-            <li>LRU + TTL</li>
-            <li>ReentrantLock</li>
-            <li>JUnit 5</li>
-            <li>GitHub Actions</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Rin0m/Swiftcache" class="link-arrow" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="viewCodeSwiftCache">Repository SwiftCache auf GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
+      <div class="projects-carousel" role="region" aria-roledescription="carousel" aria-labelledby="projects-heading">
+        <div class="carousel-track" tabindex="0" role="group" aria-label="Projektkarten" data-i18n-aria="carouselSlidesLabel">
+          <article class="project-card" role="group" aria-roledescription="slide" aria-label="1 von 4: SwiftCache" data-slide-index="0" data-project-name="SwiftCache">
+            <div class="project-top">
+              <span class="project-type" data-i18n="pSwiftType">Java Library · Concurrency</span>
+              <span class="project-lang">Java 21</span>
+            </div>
+            <h3>SwiftCache</h3>
+            <p class="project-desc" data-i18n="pSwiftDesc">
+              Leichtgewichtige, threadsichere In-Memory-LRU- &amp; TTL-Cache-Bibliothek für Java 21 ohne externe Laufzeitabhängigkeiten – mit O(1)-LRU-Verdrängung, pro-Eintrag-TTL, Cache-Aside-Helper (getOrCompute) und Live-Metriken.
+            </p>
+            <ul class="project-highlights" role="list">
+              <li data-i18n="pSwiftH1">Thread-sicher via ReentrantLock &amp; CacheStats-Record (Hit-Rate, Evictions)</li>
+              <li data-i18n="pSwiftH2">Deterministische TTL-Tests per injizierbarer java.time.Clock &amp; GitHub-Actions-CI</li>
+            </ul>
+            <ul class="tag-list" role="list" aria-label="Technologien für SwiftCache" data-i18n-aria="tagsSwiftCache">
+              <li>Java 21</li>
+              <li>Zero Dependencies</li>
+              <li>LRU + TTL</li>
+              <li>ReentrantLock</li>
+              <li>JUnit 5</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Rin0m/Swiftcache" class="link-arrow" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="viewCodeSwiftCache">Repository SwiftCache auf GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
 
-        <article class="project-card project-card--featured reveal">
-          <div class="project-top">
-            <span class="project-type" data-i18n="p1Type">Backend · REST API</span>
-            <span class="project-lang">Java 21</span>
-          </div>
-          <h3>LinkForge</h3>
-          <p class="project-desc" data-i18n="p1Desc">
-            Produktionsnaher URL-Shortener als REST-API mit Spring Boot: erzeugt eindeutige 6-stellige Base62-Kurzlinks mit HTTP-302-Weiterleitung, Klick-Statistiken, Eingabevalidierung und zentraler JSON-Fehlerbehandlung.
-          </p>
-          <ul class="project-highlights" role="list">
-            <li data-i18n="p1H1">OpenAPI / Swagger-UI &amp; JUnit-/MockMvc-Integrationstests</li>
-            <li data-i18n="p1H2">Multi-Stage-Dockerfile &amp; automatisierte GitHub-Actions-CI</li>
-          </ul>
-          <ul class="tag-list" role="list" aria-label="Technologien für LinkForge">
-            <li>Java 21</li>
-            <li>Spring Boot 4</li>
-            <li>Spring Data JPA</li>
-            <li>Swagger UI</li>
-            <li>Docker</li>
-            <li>GitHub Actions</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Rin0m/LinkForge" class="link-arrow" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="viewCodeLinkForge">Repository LinkForge auf GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
+          <article class="project-card" role="group" aria-roledescription="slide" aria-label="2 von 4: LinkForge" data-slide-index="1" data-project-name="LinkForge">
+            <div class="project-top">
+              <span class="project-type" data-i18n="p1Type">Backend · REST API</span>
+              <span class="project-lang">Java 21</span>
+            </div>
+            <h3>LinkForge</h3>
+            <p class="project-desc" data-i18n="p1Desc">
+              Produktionsnaher URL-Shortener als REST-API mit Spring Boot: erzeugt eindeutige 6-stellige Base62-Kurzlinks mit HTTP-302-Weiterleitung, Klick-Statistiken, Eingabevalidierung und zentraler JSON-Fehlerbehandlung.
+            </p>
+            <ul class="project-highlights" role="list">
+              <li data-i18n="p1H1">OpenAPI / Swagger-UI &amp; JUnit-/MockMvc-Integrationstests</li>
+              <li data-i18n="p1H2">Multi-Stage-Dockerfile &amp; automatisierte GitHub-Actions-CI</li>
+            </ul>
+            <ul class="tag-list" role="list" aria-label="Technologien für LinkForge" data-i18n-aria="tagsLinkForge">
+              <li>Java 21</li>
+              <li>Spring Boot 4</li>
+              <li>Spring Data JPA</li>
+              <li>Swagger UI</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Rin0m/LinkForge" class="link-arrow" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="viewCodeLinkForge">Repository LinkForge auf GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
 
-        <article class="project-card reveal">
-          <div class="project-top">
-            <span class="project-type" data-i18n="pDupType">CLI-Tool · Filesystem</span>
-            <span class="project-lang">Java 21</span>
-          </div>
-          <h3>DupSweep</h3>
-          <p class="project-desc" data-i18n="pDupDesc">
-            Schneller Duplikat-Dateifinder für die Kommandozeile mit zweistufigem Algorithmus: Vorfilterung nach Dateigröße und speicherschonendes 8-KB-Streaming-SHA-256-Hashing nur für Kandidaten.
-          </p>
-          <ul class="project-highlights" role="list">
-            <li data-i18n="pDupH1">Filter nach Größe &amp; Dateiendung (--min-size, --ext) sowie JSON-Ausgabe</li>
-            <li data-i18n="pDupH2">Ausführbare Fat-JAR (Maven Shade), JUnit-5-Tests (@TempDir) &amp; CI</li>
-          </ul>
-          <ul class="tag-list" role="list" aria-label="Technologien für DupSweep">
-            <li>Java 21</li>
-            <li>Picocli 4</li>
-            <li>SHA-256</li>
-            <li>Maven Shade</li>
-            <li>JUnit 5</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Rin0m/DupSweep" class="link-arrow" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="viewCodeDupSweep">Repository DupSweep auf GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
+          <article class="project-card" role="group" aria-roledescription="slide" aria-label="3 von 4: DupSweep" data-slide-index="2" data-project-name="DupSweep">
+            <div class="project-top">
+              <span class="project-type" data-i18n="pDupType">CLI-Tool · Filesystem</span>
+              <span class="project-lang">Java 21</span>
+            </div>
+            <h3>DupSweep</h3>
+            <p class="project-desc" data-i18n="pDupDesc">
+              Schneller Duplikat-Dateifinder für die Kommandozeile mit zweistufigem Algorithmus: Vorfilterung nach Dateigröße und speicherschonendes 8-KB-Streaming-SHA-256-Hashing nur für Kandidaten.
+            </p>
+            <ul class="project-highlights" role="list">
+              <li data-i18n="pDupH1">Filter nach Größe &amp; Dateiendung (--min-size, --ext) sowie JSON-Ausgabe</li>
+              <li data-i18n="pDupH2">Ausführbare Fat-JAR (Maven Shade), JUnit-5-Tests (@TempDir) &amp; CI</li>
+            </ul>
+            <ul class="tag-list" role="list" aria-label="Technologien für DupSweep" data-i18n-aria="tagsDupSweep">
+              <li>Java 21</li>
+              <li>Picocli 4</li>
+              <li>SHA-256</li>
+              <li>Maven Shade</li>
+              <li>JUnit 5</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Rin0m/DupSweep" class="link-arrow" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="viewCodeDupSweep">Repository DupSweep auf GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
 
-        <article class="project-card reveal">
-          <div class="project-top">
-            <span class="project-type" data-i18n="p2Type">Echtzeit-Webapp · Telegram Mini App</span>
-            <span class="project-lang">JavaScript</span>
-          </div>
-          <h3>Shahrbazi <span class="project-sub" lang="fa">(شهربازی)</span></h3>
-          <p class="project-desc" data-i18n="p2Desc">
-            Echtzeit-Multiplayer-Spieleplattform für Browser und Telegram mit 14 klassischen Brett-, Karten-, Logik- und Partyspielen (u. a. Schach, Backgammon, Ludo, Hokm, Codenames, Mafia und Sudoku).
-          </p>
-          <ul class="project-highlights" role="list">
-            <li data-i18n="p2H1">Live-Lobbys, KI-Bots, monatliche Bestenlisten &amp; modulare Plugin-Engine</li>
-            <li data-i18n="p2H2">Dreisprachige Oberfläche: Persisch (RTL), Deutsch &amp; Englisch</li>
-          </ul>
-          <ul class="tag-list" role="list" aria-label="Technologien für Shahrbazi">
-            <li>Node.js</li>
-            <li>Express 4</li>
-            <li>Socket.IO 4</li>
-            <li>grammY</li>
-            <li>HTML5 / CSS3</li>
-            <li>i18n</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Rin0m/Sharebazi" class="link-arrow" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="viewCodeShahrbazi">Repository Shahrbazi auf GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
+          <article class="project-card" role="group" aria-roledescription="slide" aria-label="4 von 4: Shahrbazi" data-slide-index="3" data-project-name="Shahrbazi">
+            <div class="project-top">
+              <span class="project-type" data-i18n="p2Type">Echtzeit-Webapp · Telegram Mini App</span>
+              <span class="project-lang">JavaScript</span>
+            </div>
+            <h3>Shahrbazi <span class="project-sub" lang="fa">(شهربازی)</span></h3>
+            <p class="project-desc" data-i18n="p2Desc">
+              Echtzeit-Multiplayer-Spieleplattform für Browser und Telegram mit 14 klassischen Brett-, Karten-, Logik- und Partyspielen (u. a. Schach, Backgammon, Ludo, Hokm, Codenames, Mafia und Sudoku).
+            </p>
+            <ul class="project-highlights" role="list">
+              <li data-i18n="p2H1">Live-Lobbys, KI-Bots, monatliche Bestenlisten &amp; modulare Plugin-Engine</li>
+              <li data-i18n="p2H2">Dreisprachige Oberfläche: Persisch (RTL), Deutsch &amp; Englisch</li>
+            </ul>
+            <ul class="tag-list" role="list" aria-label="Technologien für Shahrbazi" data-i18n-aria="tagsShahrbazi">
+              <li>Node.js</li>
+              <li>Express 4</li>
+              <li>Socket.IO 4</li>
+              <li>grammY</li>
+              <li>HTML5 / CSS3</li>
+              <li>i18n</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Rin0m/Sharebazi" class="link-arrow" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="viewCodeShahrbazi">Repository Shahrbazi auf GitHub</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
 
-        <article class="project-card reveal">
-          <div class="project-top">
-            <span class="project-type" data-i18n="p3Type">Multiplayer-Browserspiel</span>
-            <span class="project-lang">HTML / JS</span>
-          </div>
-          <h3>Esm Famil</h3>
-          <p class="project-desc" data-i18n="p3Desc">
-            Kostenloses „Stadt, Land, Fluss“-Echtzeitspiel für 2–12 Personen ohne Anmeldung – mit frei anpassbaren Kategorien, Timern, Gastgeber-Auswertung und acht wählbaren persischen Teppich-Themes.
-          </p>
-          <ul class="project-highlights" role="list">
-            <li data-i18n="p3H1">Automatisierter Mehrspieler-Simulationstest (3 Clients)</li>
-            <li data-i18n="p3H2">Vollständig lokalisiert auf Persisch, Deutsch &amp; Englisch</li>
-          </ul>
-          <ul class="tag-list" role="list" aria-label="Technologien für Esm Famil">
-            <li>Node.js</li>
-            <li>Vanilla JS</li>
-            <li>HTML5 / CSS3</li>
-            <li>Multiplayer</li>
-            <li>i18n</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/Rin0m/esm-famil" class="link-arrow" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="viewCodeEsmFamil">Repository Esm Famil auf GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
+        <div class="carousel-footer">
+          <nav class="carousel-markers" aria-label="Projekt auswählen" data-i18n-aria="carouselMarkersLabel"></nav>
+          <p class="carousel-counter" aria-hidden="true">1 / 4</p>
+        </div>
+
+        <p class="visually-hidden carousel-status" role="status" aria-live="polite" aria-atomic="true"></p>
       </div>
 
       <p class="more-projects">
