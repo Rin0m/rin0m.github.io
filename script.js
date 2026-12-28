@@ -39,13 +39,25 @@
       projectsEyebrow: "Ausgewählte Arbeiten",
       projectsTitle: "GitHub-Projekte",
       projectsLead:
-        "Eigene Open-Source-Projekte aus den Bereichen Backend-Entwicklung, REST-APIs und Echtzeit-Webanwendungen.",
+        "Eigene Open-Source-Projekte aus den Bereichen Java-Bibliotheken, REST-APIs, CLI-Tools und Echtzeit-Webanwendungen.",
+      pSwiftType: "Java Library · Concurrency",
+      pSwiftDesc:
+        "Leichtgewichtige, threadsichere In-Memory-LRU- & TTL-Cache-Bibliothek für Java 21 ohne externe Laufzeitabhängigkeiten – mit O(1)-LRU-Verdrängung, pro-Eintrag-TTL, Cache-Aside-Helper (getOrCompute) und Live-Metriken.",
+      pSwiftH1: "Thread-sicher via ReentrantLock & CacheStats-Record (Hit-Rate, Evictions)",
+      pSwiftH2: "Deterministische TTL-Tests per injizierbarer java.time.Clock & GitHub-Actions-CI",
+      viewCodeSwiftCache: "Repository SwiftCache auf GitHub",
       p1Type: "Backend · REST API",
       p1Desc:
         "Produktionsnaher URL-Shortener als REST-API mit Spring Boot: erzeugt eindeutige 6-stellige Base62-Kurzlinks mit HTTP-302-Weiterleitung, Klick-Statistiken, Eingabevalidierung und zentraler JSON-Fehlerbehandlung.",
       p1H1: "OpenAPI / Swagger-UI & JUnit-/MockMvc-Integrationstests",
       p1H2: "Multi-Stage-Dockerfile & automatisierte GitHub-Actions-CI",
       viewCodeLinkForge: "Repository LinkForge auf GitHub",
+      pDupType: "CLI-Tool · Filesystem",
+      pDupDesc:
+        "Schneller Duplikat-Dateifinder für die Kommandozeile mit zweistufigem Algorithmus: Vorfilterung nach Dateigröße und speicherschonendes 8-KB-Streaming-SHA-256-Hashing nur für Kandidaten.",
+      pDupH1: "Filter nach Größe & Dateiendung (--min-size, --ext) sowie JSON-Ausgabe",
+      pDupH2: "Ausführbare Fat-JAR (Maven Shade), JUnit-5-Tests (@TempDir) & CI",
+      viewCodeDupSweep: "Repository DupSweep auf GitHub",
       p2Type: "Echtzeit-Webapp · Telegram Mini App",
       p2Desc:
         "Echtzeit-Multiplayer-Spieleplattform für Browser und Telegram mit 14 klassischen Brett-, Karten-, Logik- und Partyspielen (u. a. Schach, Backgammon, Ludo, Hokm, Codenames, Mafia und Sudoku).",
@@ -132,13 +144,25 @@
       projectsEyebrow: "Selected Work",
       projectsTitle: "GitHub Projects",
       projectsLead:
-        "Personal open-source projects covering backend engineering, REST APIs, and real-time web applications.",
+        "Personal open-source projects covering Java libraries, REST APIs, CLI tools, and real-time web applications.",
+      pSwiftType: "Java Library · Concurrency",
+      pSwiftDesc:
+        "Lightweight, zero-dependency, thread-safe in-memory LRU + TTL cache library for Java 21 — featuring O(1) LRU eviction, per-entry TTL expiration, cache-aside getOrCompute helper, and live metrics.",
+      pSwiftH1: "Thread-safe via ReentrantLock & immutable CacheStats record (hit rate, evictions)",
+      pSwiftH2: "Deterministic TTL tests via injectable java.time.Clock & GitHub Actions CI",
+      viewCodeSwiftCache: "SwiftCache repository on GitHub",
       p1Type: "Backend · REST API",
       p1Desc:
         "Production-style URL Shortener REST API built with Spring Boot: generates unique 6-character Base62 short codes with HTTP 302 redirects, click tracking, Bean Validation, and centralized JSON error handling.",
       p1H1: "OpenAPI / Swagger UI & JUnit / MockMvc integration tests",
       p1H2: "Multi-stage Dockerfile & automated GitHub Actions CI",
       viewCodeLinkForge: "LinkForge repository on GitHub",
+      pDupType: "CLI Tool · Filesystem",
+      pDupDesc:
+        "Fast, lightweight duplicate file finder CLI built with Java 21 and Picocli using a two-stage pipeline: file-size pre-filtering followed by constant-memory 8 KB streaming SHA-256 hashing.",
+      pDupH1: "Size & extension filters (--min-size, --ext) plus human-readable or --json output",
+      pDupH2: "Runnable fat JAR (Maven Shade), JUnit 5 (@TempDir) tests & GitHub Actions CI",
+      viewCodeDupSweep: "DupSweep repository on GitHub",
       p2Type: "Real-Time Web App · Telegram Mini App",
       p2Desc:
         "Real-time multiplayer game hub for browser and Telegram featuring 14 classic board, card, logic, and party games (including Chess, Backgammon, Ludo, Hokm, Codenames, Mafia, and Sudoku).",

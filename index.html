@@ -161,12 +161,41 @@
         <p class="eyebrow" data-i18n="projectsEyebrow">Ausgewählte Arbeiten</p>
         <h2 data-i18n="projectsTitle">GitHub-Projekte</h2>
         <p class="section-lead" data-i18n="projectsLead">
-          Eigene Open-Source-Projekte aus den Bereichen Backend-Entwicklung, REST-APIs und Echtzeit-Webanwendungen.
+          Eigene Open-Source-Projekte aus den Bereichen Java-Bibliotheken, REST-APIs, CLI-Tools und Echtzeit-Webanwendungen.
         </p>
       </div>
 
       <div class="projects-grid">
-        <article class="project-card reveal">
+        <article class="project-card project-card--featured reveal">
+          <div class="project-top">
+            <span class="project-type" data-i18n="pSwiftType">Java Library · Concurrency</span>
+            <span class="project-lang">Java 21</span>
+          </div>
+          <h3>SwiftCache</h3>
+          <p class="project-desc" data-i18n="pSwiftDesc">
+            Leichtgewichtige, threadsichere In-Memory-LRU- &amp; TTL-Cache-Bibliothek für Java 21 ohne externe Laufzeitabhängigkeiten – mit O(1)-LRU-Verdrängung, pro-Eintrag-TTL, Cache-Aside-Helper (getOrCompute) und Live-Metriken.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li data-i18n="pSwiftH1">Thread-sicher via ReentrantLock &amp; CacheStats-Record (Hit-Rate, Evictions)</li>
+            <li data-i18n="pSwiftH2">Deterministische TTL-Tests per injizierbarer java.time.Clock &amp; GitHub-Actions-CI</li>
+          </ul>
+          <ul class="tag-list" role="list" aria-label="Technologien für SwiftCache">
+            <li>Java 21</li>
+            <li>Zero Dependencies</li>
+            <li>LRU + TTL</li>
+            <li>ReentrantLock</li>
+            <li>JUnit 5</li>
+            <li>GitHub Actions</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Rin0m/Swiftcache" class="link-arrow" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="viewCodeSwiftCache">Repository SwiftCache auf GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card project-card--featured reveal">
           <div class="project-top">
             <span class="project-type" data-i18n="p1Type">Backend · REST API</span>
             <span class="project-lang">Java 21</span>
@@ -190,6 +219,34 @@
           <div class="project-links">
             <a href="https://github.com/Rin0m/LinkForge" class="link-arrow" target="_blank" rel="noopener noreferrer">
               <span data-i18n="viewCodeLinkForge">Repository LinkForge auf GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-type" data-i18n="pDupType">CLI-Tool · Filesystem</span>
+            <span class="project-lang">Java 21</span>
+          </div>
+          <h3>DupSweep</h3>
+          <p class="project-desc" data-i18n="pDupDesc">
+            Schneller Duplikat-Dateifinder für die Kommandozeile mit zweistufigem Algorithmus: Vorfilterung nach Dateigröße und speicherschonendes 8-KB-Streaming-SHA-256-Hashing nur für Kandidaten.
+          </p>
+          <ul class="project-highlights" role="list">
+            <li data-i18n="pDupH1">Filter nach Größe &amp; Dateiendung (--min-size, --ext) sowie JSON-Ausgabe</li>
+            <li data-i18n="pDupH2">Ausführbare Fat-JAR (Maven Shade), JUnit-5-Tests (@TempDir) &amp; CI</li>
+          </ul>
+          <ul class="tag-list" role="list" aria-label="Technologien für DupSweep">
+            <li>Java 21</li>
+            <li>Picocli 4</li>
+            <li>SHA-256</li>
+            <li>Maven Shade</li>
+            <li>JUnit 5</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/Rin0m/DupSweep" class="link-arrow" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="viewCodeDupSweep">Repository DupSweep auf GitHub</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -358,7 +415,8 @@
             <li>REST APIs &amp; Swagger</li>
             <li>Git &amp; GitHub Actions</li>
             <li>Docker &amp; Maven</li>
-            <li>JUnit &amp; MockMvc</li>
+            <li>JUnit 5 &amp; MockMvc</li>
+            <li>Picocli</li>
             <li>IntelliJ IDEA</li>
             <li>Microsoft Office</li>
           </ul>

@@ -626,14 +626,15 @@ h3 {
   color: var(--muted);
 }
 
-/* Projects */
+/* Projects — 2 featured cards on top row, 3 cards on second row (6-col bento) */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
 .project-card {
+  grid-column: span 2;
   display: flex;
   flex-direction: column;
   padding: 1.5rem;
@@ -642,6 +643,10 @@ h3 {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
   transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.project-card--featured {
+  grid-column: span 3;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -954,6 +959,11 @@ h3 {
 
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card,
+  .project-card--featured {
+    grid-column: auto;
   }
 }
 
